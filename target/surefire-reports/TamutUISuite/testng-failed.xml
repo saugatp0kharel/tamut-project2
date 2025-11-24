@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TamutUISuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Project2Tests(failed)" verbose="0">
+    <classes>
+      <class name="edu.tamut.tests.ComputerScienceFromMainTest">
+        <methods>
+          <include name="verifyComputerScienceFromMainAndVisitUs"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- edu.tamut.tests.ComputerScienceFromMainTest -->
+      <class name="edu.tamut.tests.ComputerScienceSearchTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="verifyComputerScienceFromSearch"/>
+        </methods>
+      </class> <!-- edu.tamut.tests.ComputerScienceSearchTest -->
+    </classes>
+  </test> <!-- Project2Tests(failed) -->
+</suite> <!-- Failed suite [TamutUISuite] -->

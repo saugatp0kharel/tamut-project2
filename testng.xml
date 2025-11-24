@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="TamutUISuite">
+    <test name="Project2Tests">
+        <classes>
+            <class name="edu.tamut.tests.VisitUsTest"/>
+            <class name="edu.tamut.tests.ComputerScienceSearchTest"/>
+            <class name="edu.tamut.tests.ComputerScienceFromMainTest"/>
+            <class name="edu.tamut.tests.WomenSearchTest"/>
+            <class name="edu.tamut.tests.WomenFromAlumniTest"/>
+        </classes>
+    </test>
+</suite>
